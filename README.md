@@ -7,6 +7,8 @@
 - 본문 사진 주소: `https://904bath.github.io/904-media2/blog/<현장슬러그>/<버전>/NN.jpg`
 - 새 현장을 올리면 index.html 현장 목록과 section을 추가하고(처음이면 `#empty` section은 지움) version.json 과 index.html 의 PV 를 같은 값으로 바꾼다
 
+- 3D 견적 홍보는 확정본 하나만 둔다 (2026-12-26, 다른 릴스와 지난 버전은 사장님 요청으로 지움)
+
 예전 저장소는 발행된 글과 링크가 쓰고 있으니 지우거나 옮기지 않는다.
 - 904-request/blog : 예전 블로그 사진, 공용 도구(blog/tools)와 로고(blog/assets)는 계속 여기 것을 쓴다
 - 904-media : 홍보 완성본 1
